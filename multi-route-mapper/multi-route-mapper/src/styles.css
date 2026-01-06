@@ -1,0 +1,15 @@
+html,body,#root{height:100%;margin:0}
+.app{display:flex;flex-direction:column;height:100vh}
+.topbar{padding:12px;background:#0f172a;color:#fff;display:flex;gap:16px;align-items:center}
+.topbar h1{margin:0;font-size:18px}
+.searchForm{display:flex;gap:8px}
+.searchForm input{padding:8px;border-radius:6px;border:1px solid #ccc}
+.searchForm button{padding:8px 12px;border-radius:6px;border:none;background:#10b981;color:#fff}
+.main{flex:1}
+.mapWrap{display:flex;flex:1}
+.leftPanel{width:320px;padding:12px;background:#f7fafc;overflow:auto}
+.mapPanel{flex:1}
+.routeItem{padding:8px;border-radius:6px;margin-bottom:8px;background:#fff;border:1px solid #e5e7eb;cursor:pointer}
+.routeItem.selected{box-shadow:0 4px 12px rgba(0,0,0,0.08)}
+.badge{display:inline-block;padding:4px 6px;margin-right:6px;background:#eef2ff;border-radius:4px;font-size:12px}
+.footer{padding:8px;text-align:center;background:#111827;color:#fff}
